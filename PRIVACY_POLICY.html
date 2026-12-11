@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Slot Hunter</title>
+<style>
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;max-width:820px;margin:0 auto;padding:24px 20px 60px;line-height:1.65;color:#1c2430;background:#fff}
+h1{font-size:28px;margin-bottom:4px}h2{font-size:21px;margin-top:32px}h3{font-size:17px;margin-top:22px}
+@media(prefers-color-scheme:dark){body{background:#12161d;color:#e6ebf2}}
+</style>
+</head>
+<body>
+<h1>Privacy Policy - Slot Hunter</h1>
+<p><strong>Last updated: 11 December 2026</strong></p>
+<h2>Introduction</h2>
+<p>Slot Hunter is a Chrome extension that helps its user work through an appointment booking on the Indian Visa Application Centre (IVAC) website, appointment.ivacbd.com. It signs the user in, fills in details the user has saved, uploads the user&#x27;s IVAC webfile PDFs, checks for available appointment dates and slots, helps with one-time password (OTP) codes, and, if the user turns it on, helps with steps on the DGePay payment pages. Slot Hunter is not made by, endorsed by, or affiliated with IVAC.</p>
+<p>This policy explains, in full, what user data Slot Hunter collects, how that data is handled and used, where it is stored, how long it is kept, and with whom it is shared. It covers the Chrome extension, the licence and OTP relay service the extension connects to, and the optional OTP Hunter Android companion app, which is described in the relay section below. If a type of data is not listed in this policy, Slot Hunter does not collect it.</p>
+<h2>Information we collect</h2>
+<p>Slot Hunter collects only the information listed in this section, and only because the user types it in, adds it, or turns on the feature that needs it.</p>
+<h3>Account profiles and IVAC sign-in details</h3>
+<p>Phone number and password: the phone number and the IVAC account password the user enters for sign-in;</p>
+<p>Profile choices: a profile name the user chooses, the preferred mission (for example Dhaka, Sylhet, Chittagong, Rajshahi, or Khulna), the preferred IVAC centre, and preferred appointment dates;</p>
+<p>Settings for a profile: hunting and timing settings, such as delays between checks, the number of months to scan, and the OTP timeout.</p>
+<h3>Webfile PDFs and the information read from them</h3>
+<p>The user may add up to four IVAC webfile PDFs to a profile. Slot Hunter reads each PDF on the user&#x27;s own computer to show and check it, and reads the applicant&#x27;s name, the mission or city shown in the form, the application ID, the web registration date, and the applicant photo embedded in the PDF. That reading happens locally in the browser. The PDFs and the information read from them are stored only as described in the storage section below, and a PDF leaves the computer only when it is uploaded to the IVAC website itself, as described in the sharing section.</p>
+<h3>One-time password (OTP) codes</h3>
+<p>Typed or pasted codes: If the user types an OTP code, or pastes an IVAC SMS message into the extension, the code is handled on the user&#x27;s own computer. Pasting a message does not send the full message anywhere; the extension picks the code out of it locally.</p>
+<p>Relay codes: If the user turns on Phone OTP auto-fill and pairs the OTP Hunter companion app, the app sends a code from an IVAC OTP SMS to our relay service, and the extension asks that relay for the code so it can fill it in. What the app sends is listed in the relay section below.</p>
+<h3>Licence information</h3>
+<p>Slot Hunter is activated with a licence key. To activate and check a licence, the extension uses the licence key the user enters and a device ID. The device ID is a random identifier the extension generates itself; it is not the computer&#x27;s hardware serial number, MAC address, or any identifier taken from the operating system.</p>
+<h3>IVAC session information</h3>
+<p>The extension can read the user&#x27;s IVAC session cookies for the IVAC domains (ivacbd.com, appointment.ivacbd.com, and api.ivacbd.com). It uses them in two ways only: to clear old IVAC cookies at the start of a new day&#x27;s first hunt so a new account starts with a clean session, and for the Session tool, where the user can copy their signed-in session, or paste a session they copied, as described in the handling section.</p>
+<h3>Payment choices, but not payment credentials</h3>
+<p>If the user turns on Auto Payment, the extension stores the user&#x27;s payment choices: whether each automatic step is on or off, and the name of the Mobile Banking provider the user picked (for example bKash or Nagad). It also stores the payment link the IVAC site produces, so the user can copy it. Slot Hunter does not collect, read, fill in, or store any payment PIN, payment OTP, card number, or mobile banking password. Those steps are always left to the user on the payment provider&#x27;s own page.</p>
+<h3>Preferences and temporary run information</h3>
+<p>The extension stores display and behaviour preferences (such as theme, Low End PC Mode, sounds, notifications, and whether Force Upload is on) and temporary information about a run in progress, such as the dates and slot times last seen, the current stage, and the last OTP code received and when it arrived. This information is stored only on the user&#x27;s computer.</p>
+<h2>How we handle and use information</h2>
+<p>User data is used only to provide the features the user is using. It is not used for advertising, marketing, profiling, credit decisions, or any other purpose.</p>
+<p>Signing in and hunting for a slot: The saved phone number and password are filled into the IVAC sign-in page, and the saved mission, centre, and preferred dates are used to run the appointment search the user started.</p>
+<p>Uploading webfiles: Webfile PDFs the user added are uploaded to the IVAC website, on the user&#x27;s own signed-in session, when the flow or the user reaches the upload step. The name, mission, application ID, registration date, and photo read from a PDF are used locally to label the file, check that it matches the profile&#x27;s mission, warn if it is older than IVAC accepts, and show it in the panel.</p>
+<p>Using an OTP code: An OTP code is filled into the OTP boxes on the IVAC page, or shown to the user so they can type it in themselves.</p>
+<p>Checking a licence: The licence key and device ID are sent to our licence service to activate the key, confirm it is still valid, and free it when the user deactivates or changes it. The extension checks a licence again about once an hour while it is in use.</p>
+<p>Helping on payment pages: With Auto Payment on, the extension clicks only the steps the user enabled on the IVAC and DGePay pages: the Continue Payment button when it becomes enabled, the close control on the DGePay phone-number popup, the Mobile Banking provider the user picked by name, and the final Pay button when it becomes enabled. It does not fill in a phone number on that popup, and it does nothing on the payment provider&#x27;s own PIN or OTP page.</p>
+<p>Copying or pasting a session: The Session tool acts only when the user presses its buttons. Copy builds a session string from the IVAC cookies and the IVAC page&#x27;s stored sign-in data and puts it in a text box and, where the browser allows it, on the user&#x27;s clipboard, so the user can move their own session themselves. Paste applies a session string the user supplies. Session information is never sent to our servers by this tool.</p>
+<p>Checking for updates: About every six hours, and when the user presses Check for Update, the extension downloads a small version file from Google Drive to learn whether a newer version exists. That request carries no profile, licence, OTP, or other user data.</p>
+<h2>The OTP relay and the OTP Hunter app</h2>
+<p>Phone OTP auto-fill is optional and is off unless the user pairs an app and turns it on. When it is on, the extension polls our relay service only while the IVAC flow is actually waiting for an OTP code, and during a short user-started relay test. Each poll sends the pairing client key and the phone number the user saved for the relay, so the relay returns only that user&#x27;s code.</p>
+<p>The OTP Hunter Android app sends only five things to the same relay service: the client key, the OTP code itself, a masked phone number (part of the number is hidden; the full number is not sent by the app), a device ID, and the phone model. When the app starts it also registers the phone with the relay, sending the device ID, the app version, the phone model, the client key, and the masked phone number, with no code. The full text of an SMS message is never sent, and no other messages, such as bank or mobile banking messages, are sent.</p>
+<h2>Permissions used by the extension</h2>
+<p>Slot Hunter asks the browser for the permissions below, and for access to the websites below, only so it can do the job described in this policy. It does not use any of them to look at other websites, read browsing history, or collect information beyond what this policy lists. The extension has one single purpose: helping its user book an IVAC appointment. Every permission serves that purpose.</p>
+<h3>Browser permissions</h3>
+<p>Storage: to save the user’s profiles, settings, licence record, and temporary run information on the user’s own computer, as described in the storage section.</p>
+<p>Cookies: to read the user’s IVAC session cookies so it can clear old IVAC cookies at the start of a new day’s first hunt, and to build the session string for the Session tool when the user asks for it. It also sets and reads one cookie of its own, named sh_device, on the licence service domain only: it holds the random device ID described above, so that if the extension is uninstalled and reinstalled in the same browser, the same device ID is restored and the licence key keeps working instead of looking like a new device. The cookie contains nothing else, is not used for tracking or advertising, and can be deleted at any time through the browser’s cookie controls. It never reads cookies from any other website.</p>
+<p>Tabs: to find the IVAC tab the user is hunting in, open the side panel and floating window on it, and show the current step.</p>
+<p>Web navigation: to notice when the IVAC page moves between steps without a full reload, so the side panel can close and the flow can follow the page.</p>
+<p>Scripting: to run the extension’s own code on the IVAC and DGePay pages, so it can fill in details the user saved, dismiss notices, and click the steps the user enabled.</p>
+<p>Alarms: to run timed background work, such as the hourly licence check, the OTP relay poll while the IVAC flow is waiting for a code, and the watchdog that keeps a hunt alive.</p>
+<p>Notifications: to tell the user when a slot is found or a run needs attention.</p>
+<p>Side panel: to show the extension’s side panel on IVAC pages.</p>
+<p>Offscreen: to copy text to the clipboard (for example a session string or a payment link the user asked to copy) and to play the short notification sounds the user enabled. It is not used to read web pages.</p>
+<p>Debugger: to perform the trusted click the extension falls back to when a normal click does not work on a page element. It attaches to the IVAC or DGePay tab only, moves the visible mouse pointer to the element, and clicks it, in the same way a user would. It is used only on those two sites, only while the user is running a hunt or a payment step, and it is detached immediately after the click. The extension does not use it to read page content, capture network traffic, or inspect any other tab. Because this permission lets the extension drive the browser, Chrome shows its own warning banner while a debugger session is active.</p>
+<h3>Website access (host permissions)</h3>
+<p>IVAC websites (appointment.ivacbd.com, ivacbd.com, api.ivacbd.com): the site the extension is built for — signing in, checking dates, uploading webfiles, and handling OTP codes.</p>
+<p>DGePay payment pages (checkout.dgepay.net and other dgepay.net pages): the payment pages IVAC sends the user to — only the automatic steps the user enabled, as described in the handling section.</p>
+<p>Licence and relay service (*.workers.dev): the address of our own licence and OTP relay service, for licence checks and for delivering OTP codes the user paired.</p>
+<p>Google Drive (drive.google.com and drive.usercontent.google.com): only to download the small version file for the update check, about every six hours and when the user presses Check for Update. No user data is sent with that request.</p>
+<h2>Where information is stored</h2>
+<h3>On the user&#x27;s own computer</h3>
+<p>Almost everything Slot Hunter handles never leaves the user&#x27;s computer. Profiles (including the phone number, IVAC password, mission, centre, preferred dates, and settings), the webfile PDFs added to a profile and the information read from them, payment choices and the saved payment link, preferences, the licence key together with its signed licence record, the relay pairing details, the last OTP code received, and temporary run information are stored in the browser&#x27;s extension storage (chrome.storage.local) on that computer. Anyone who can open that browser profile can open the extension, so users should protect their computer and browser profile as they would their IVAC account.</p>
+<p>One item is also kept in Chrome&#x27;s synced extension storage (chrome.storage.sync): the device ID. It is kept there so that if the extension is reinstalled in the same browser, signed in to the same Google account, it keeps the same device ID instead of looking like a new device and using up the licence&#x27;s device place. No profile, password, PDF, OTP code, or licence key is stored in synced storage. The same device ID is also backed up in the sh_device cookie on the licence service domain, for the same reinstall reason. No profile, password, PDF, OTP code, or licence key is stored in that cookie.</p>
+<h3>On our server</h3>
+<p>Our licence and relay service runs on Cloudflare Workers, and its records are stored in Cloudflare KV storage. Only two kinds of user data are stored there:</p>
+<p>Licence records: the licence key, the device ID it is bound to, its plan and expiry, and activation and check records needed to run the licence system and stop a key being used on more devices than it allows.</p>
+<p>A waiting OTP code: an OTP code waiting to be collected, kept together with the client key and phone number it belongs to so it can be delivered to the right extension.</p>
+<p>No profile details, IVAC password, webfile PDF, IVAC session cookie, or payment information is stored on our server.</p>
+<h2>Information sharing and disclosure</h2>
+<p>We do not sell user data. We do not rent it, trade it, or share it with advertisers, data brokers, or analytics providers, and Slot Hunter contains no advertising or analytics software.</p>
+<p>User data goes outside the user&#x27;s computer only in these cases:</p>
+<p>To IVAC, at the user&#x27;s direction: Details the user saved, and the webfile PDFs the user added, are submitted to the IVAC website and its service (api.ivacbd.com) as part of the booking the user asked the extension to make. That is the purpose of the extension, and IVAC&#x27;s own handling of that information is governed by IVAC&#x27;s terms and privacy practices.</p>
+<p>On payment pages: On the DGePay checkout pages, the extension only performs the clicks described in this policy. It sends DGePay no profile, licence, or OTP data, and it provides no information at all to the mobile banking provider whose page follows.</p>
+<p>To our own licence and relay service: The licence key and device ID go to our licence service, and the client key, saved relay phone number, and OTP codes pass through our relay service, both at the service address the extension is built to use. That service is hosted on Cloudflare, which processes the traffic and stores the records described above on our behalf. It is not shared with any other company.</p>
+<p>To Google Drive, for the update check only: The update check downloads a version file from Google Drive. No user data is sent with that request, beyond what any ordinary web request carries, such as the computer&#x27;s internet address, which Google handles under its own privacy policy.</p>
+<p>Where the user chooses: If the user copies a session with the Session tool, where that session string goes next is the user&#x27;s own choice; the extension itself sends it nowhere.</p>
+<p>If the law requires it: We may disclose stored licence or relay records if the law requires it, or to protect the service against fraud or abuse of licence keys.</p>
+<h2>Data retention and deletion</h2>
+<p>On the user&#x27;s computer: Data stored on the user&#x27;s computer stays there until the user deletes it. Deleting a profile removes that profile&#x27;s saved details and PDFs, the Reset account tool removes the current account&#x27;s data, and uninstalling the extension removes the extension&#x27;s locally stored data. Removing the extension does not by itself delete the synced backup of the device ID held by Chrome sync or the sh_device cookie on the licence service domain, which the user can clear through their browser&#x27;s sync, storage, and cookie controls.</p>
+<p>On the relay: A relay OTP code is kept only until the extension reads it. It is deleted when it is read, and each code is delivered once.</p>
+<p>Licence records: Licence records are kept while a licence is active and for as long as needed afterwards to administer keys, prevent abuse, and answer support questions. When a user deactivates a licence in the extension, the key is freed from that device. A user can also contact us, using the address at the end of this policy, to ask for their licence record and any relay registration for their device to be deleted.</p>
+<h2>Security</h2>
+<p>Connections between the extension and our licence and relay service, the IVAC website, and Google Drive use encrypted HTTPS connections. Licence answers from our service are digitally signed, and the extension checks that signature before it trusts an answer, so a licence record stored on the computer cannot simply be edited to extend it. Relay codes are delivered once and then deleted, as described above. No method of storage or transmission is completely secure, and users should keep their licence key and client key private, because anyone who has a client key can receive the OTP codes paired with it, and anyone who has a licence key may be able to use its device place.</p>
+<h2>Your choices and rights</h2>
+<p>Every feature that sends data anywhere is visible in the extension and can be left off: Phone OTP auto-fill, Auto Payment, and the Session tool each act only when the user turns them on or presses their buttons.</p>
+<p>The user can view and change the phone number, password, and other profile details they saved, delete a profile and its PDFs, and remove individual files, at any time in the extension.</p>
+<p>The user can deactivate a licence, generate a new relay client key, and turn the relay off at any time.</p>
+<p>The user can ask us what licence or relay record we hold for their key or device, and can ask for it to be corrected or deleted, by contacting us at the address below. We may ask for the licence key or client key so we can find the record.</p>
+<h2>What we do not collect</h2>
+<p>No payment PIN, payment OTP, card details, or mobile banking password.</p>
+<p>No full SMS message text. A pasted message is processed on the user&#x27;s own computer, and the companion app sends only the code, never the message.</p>
+<p>No browsing history, and no information taken from any website other than the IVAC and DGePay pages the extension is built to run on, our own licence and relay service, and the Google Drive version file used only for the update check.</p>
+<p>No contacts, emails, files, or documents from the computer, other than the webfile PDFs the user chooses to add.</p>
+<p>No advertising identifiers, analytics, or tracking of how the user uses other sites or extensions.</p>
+<h2>Children</h2>
+<p>Slot Hunter is a tool for adults making their own visa appointments. It is not directed at children, and we do not knowingly collect information from children.</p>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be published at the same address as this one, with a new last updated date at the top. If a change alters what data is collected or how it is shared, the change will be described in the updated policy before the new version of the extension that relies on it is released.</p>
+<h2>Contact</h2>
+<p>Questions about this policy, or requests about your data, can be sent to the developer at souravdey.sd017@gmail.com.</p>
+</body>
+</html>
